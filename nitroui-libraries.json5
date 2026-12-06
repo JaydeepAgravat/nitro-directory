@@ -144,4 +144,10 @@
     githubUrl: 'https://github.com/imranbarbhuiya/nitro-ui-desktop/tree/main/packages/nitro-ui-macos',
     macos: true,
   },
+  {
+    githubUrl: 'https://github.com/JaydeepAgravat/nitro-ui-notifications/tree/main/package',
+    npmPkg: 'nitro-ui-notifications',
+    ios: true,
+    android: true,
+  },
 ]
